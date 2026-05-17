@@ -1,0 +1,8 @@
+{
+  "name": "TCG Telegram Agent",
+  "description": "Telegram bot AI agent for The Capital Guru that verifies orders, parses receipts using Gemini, and sends status emails via Resend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
